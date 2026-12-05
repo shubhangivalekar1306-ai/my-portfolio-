@@ -1,126 +1,309 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio</title>
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-body {
-  font-family: Arial, sans-serif;
-  background: #f8f5ff;
-  color: #30264a;
-  line-height: 1.6;
-}
-header {
-  background: #e9ddff;
-  padding: 25px;
-  text-align: center;
-}
-header h1 {
-  color: #7045a5;
-}
-nav {
-  margin-top: 15px;
-}
-nav a {
-  color: #503477;
-  text-decoration: none;
-  margin: 8px;
-}
-section {
-  padding: 45px 20px;
-  text-align: center;
-}
-.hero {
-  padding: 80px 20px;
-}
-.hero h2 {
-  font-size: 32px;
-  color: #7045a5;
-}
-.card {
-  background: white;
-  padding: 25px;
-  margin: 15px auto;
-  max-width: 450px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px #ddd4ed;
-}
-h2 {
-  color: #7045a5;
-  margin-bottom: 15px;
-}
-footer {
-  background: #e9ddff;
-  text-align: center;
-  padding: 20px;
-}
-@media(max-width:600px) {
-  nav a {
-    display: inline-block;
-    font-size: 13px;
-  }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubhangi Valekar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-<h1>My Portfolio ✨</h1>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#education">Education</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
+    <!-- FIRST SCREEN -->
+    <section class="hero" id="home">
 
-<section class="hero" id="home">
-<h2>Hello, I'm Shubhangi 👋</h2>
-<p>BBA(CA) Graduate | Aspiring Developer</p>
-<p>Welcome to my personal portfolio!</p>
-</section>
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-<section id="about">
-<h2>About Me</h2>
-<div class="card">
-<p>I am a BBA(CA) graduate passionate about technology and programming. I love learning new skills and building creative projects.</p>
-</div>
-</section>
+            <h1>SHUBHANGI<br>VALEKAR</h1>
 
-<section id="education">
-<h2>Education 🎓</h2>
-<div class="card">
-<h3>BBA(CA)</h3>
-<p>Graduation Completed</p>
-</div>
-</section>
+            <h2>Creative Mind. Future Developer.</h2>
 
-<section id="skills">
-<h2>My Skills 💻</h2>
-<div class="card">
-<p>HTML | CSS | Web Development</p>
-</div>
-</section>
+            <p class="intro">
+                Exploring technology, building ideas
+                and creating my own journey.
+            </p>
+        </div>
 
-<section id="contact">
-<h2>Contact Me 📩</h2>
-<div class="card">
-<p>GitHub:</p>
-<a href="https://github.com/shubhangivalekar1306-ai">My GitHub Profile</a>
-</div>
-</section>
+        <div class="hero-image">
+            <img src="shubhangi.jpg" alt="Shubhangi Valekar">
+        </div>
 
-<footer>
-<p>Made with ❤️ by Shubhangi</p>
-</footer>
+
+
+    </section>
+
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about-section reveal" id="about">
+
+        <h2 class="pop-title reveal">Hey, I'm Shubhangi!</h2>
+
+        <p class="about-text">
+            I'm Shubhangi Valekar, a Bachelor of Business
+            Administration in Computer Applications (BBA CA)
+            graduate. I'm passionate about technology,
+            creativity and web development. I have knowledge
+            of HTML and CSS and I'm currently learning Python.
+            I love exploring new technologies and creating
+            something unique.
+        </p>
+        <!-- MY SKILLS SECTION -->
+        <section class="skills-section">
+
+            <h2 class="section-title reveal">My Skills</h2>
+
+            <p class="skills-subtitle reveal">
+                Technologies I'm exploring and learning.
+            </p>
+            <div class="skills-container">
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                        alt="HTML Logo">
+                    <h3>HTML</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo">
+                    <h3>CSS</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                        alt="JavaScript Logo">
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                        alt="Python Logo">
+                    <h3>Python</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                        alt="SQL Logo">
+                    <h3>SQL</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
+                        alt="Power BI Logo">
+                    <h3>Power BI</h3>
+                </div>
+
+                <div class="skill-card reveal">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+                        alt="Excel Logo">
+                    <h3>Excel</h3>
+                </div>
+
+            </div>
+        </section>
+    </section>
+    <!-- MY TEACHING JOURNEY -->
+
+    <section class="teaching-section">
+
+        <p class="teaching-label reveal">MY JOURNEY</p>
+
+        <h2 class="teaching-title reveal">
+            Beyond Coding,<br>
+            <span>Sharing Knowledge.</span>
+        </h2>
+
+        <p class="teaching-description reveal">
+            I enjoy teaching and sharing my knowledge
+            with others. My teaching journey includes
+            HTML, CSS and JavaScript, helping learners
+            understand the fundamentals of web development
+            and build their own creative ideas.
+        </p>
+
+        <div class="teaching-cards">
+
+            <div class="teaching-card reveal">
+                <span></span>
+                <h3>HTML</h3>
+                <p>Teaching the foundation of web development.</p>
+            </div>
+
+            <div class="teaching-card reveal">
+                <span></span>
+                <h3>CSS</h3>
+                <p>Teaching creative website design and styling.</p>
+            </div>
+
+            <div class="teaching-card reveal">
+                <span></span>
+                <h3>JavaScript</h3>
+                <p>Introducing interactive website development.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- MY PROJECTS SECTION -->
+
+    <section class="projects-section">
+
+        <p class="projects-label reveal">WHAT I'M BUILDING</p>
+
+        <h5 class="projects-title reveal">
+            My Creative<br>
+            <span>Projects.</span>
+        </h5>
+
+        <div class="projects-container">
+
+            <div class="project-card reveal">
+                <div class="project-number"></div>
+                <h3>My Personal Portfolio</h3>
+                <p>
+                    My personal creative portfolio showcasing
+                    my skills, teaching journey and passion
+                    for web development.
+                </p>
+                <a href="https://github.com/shubhangivalekar1306-ai/my-portfolio-" target="_blank" class="project-tag">
+                    VIEW PORTFOLIO →
+                </a>
+            </div>
+
+
+            <div class="project-card reveal">
+                <div class="project-number"></div>
+                <h3>StudySpace – Smart Study Planner</h3>
+                <p>
+                    A modern study productivity dashboard featuring
+                    task management, Pomodoro timer, progress tracking,
+                    daily motivation and recommended books.
+                </p>
+                <a href="https://github.com/shubhangivalekar1306-ai/Smart-Study-Planner" target="_blank"
+                    class="project-tag">
+                    VIEW PROJECT →
+                </a>
+            </div>
+
+
+            <div class="project-card reveal">
+                <div class="project-number"></div>
+                <h3>More Ideas Loading...</h3>
+                <p>
+                    My learning journey continues.
+                    More creative projects are on the way.
+                </p>
+                <span class="project-tag">IN PROGRESS</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ANIMATED TECH GIRL SECTION -->
+    <section class="tech-world-section reveal">
+
+        <div class="tech-world-content">
+            <p class="tech-label">✦ MY TECH WORLD</p>
+
+            <h2>
+                Code. Create.<br>
+                <span>Innovate.</span>
+            </h2>
+
+            <p>
+                Exploring technologies, learning new skills
+                and building creative ideas.
+            </p>
+        </div>
+
+
+
+
+        <div class="tech-scene">
+
+            <div class="globe"></div>
+
+            <div class="orbit orbit-one">
+                <span class="tech-icon html">HTML</span>
+                <span class="tech-icon css">CSS</span>
+                <span class="tech-icon js">JS</span>
+            </div>
+
+            <div class="orbit orbit-two">
+                <span class="tech-icon python">Python</span>
+                <span class="tech-icon sql">SQL</span>
+                <span class="tech-icon powerbi">Power BI</span>
+            </div>
+
+            <div class="girl-character">
+                <img src="girl.png" alt="3D Developer Girl">
+            </div>
+
+            <div class="platform"></div>
+
+        </div>
+
+    </section>
+
+
+    </section>
+
+    <!-- CONTACT ME SECTION -->
+    <!-- CONTACT ME SECTION -->
+
+    <section class="contact-section reveal" id="contact">
+
+        <p class="contact-label">✦ LET'S CONNECT</p>
+
+        <h2 class="contact-title">
+            Let's Create<br>
+            <span>Something Amazing.</span>
+        </h2>
+
+        <p class="contact-description">
+            Have an idea, a project or an opportunity?
+            I'd love to connect with you.
+            Let's learn, create and grow together!
+        </p>
+
+        <div class="contact-container">
+
+            <a href="mailto:shubhangivalekae1306@gmail.com" class="contact-card">
+                <span>✉</span>
+                <h3>Email Me</h3>
+                <p>Let's talk about ideas and opportunities.</p>
+                <small>SEND AN EMAIL →</small>
+            </a>
+
+            <a href="https://github.com/shubhangivalekar1306-ai" target="_blank" class="contact-card">
+                <span>⌘</span>
+                <h3>GitHub</h3>
+                <p>Explore my projects and coding journey.</p>
+                <small>VISIT GITHUB →</small>
+            </a>
+
+        </div>
+
+        <p class="contact-footer">
+            MADE WITH PASSION BY SHUBHANGI ❤️
+        </p>
+
+    </section>
+
+    </section>
+    <!-- PORTFOLIO BACKGROUND MUSIC -->
+
+    <audio id="portfolioMusic" loop preload="auto">
+        <source src="./music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicToggle" class="music-button">
+        ♫ PLAY MUSIC
+    </button>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
